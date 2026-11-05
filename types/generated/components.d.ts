@@ -432,6 +432,7 @@ export interface SectionsHouses extends Struct.ComponentSchema {
   };
   attributes: {
     description: Schema.Attribute.Blocks;
+    image: Schema.Attribute.Media<'images'>;
     logo: Schema.Attribute.Media<'images' | 'files' | 'videos' | 'audios'>;
     name: Schema.Attribute.String;
   };
@@ -745,6 +746,7 @@ export interface SectionsRecognitionItemNew extends Struct.ComponentSchema {
   attributes: {
     description: Schema.Attribute.Blocks;
     image: Schema.Attribute.Media<'images' | 'files' | 'videos' | 'audios'>;
+    images: Schema.Attribute.Media<'images', true>;
     title: Schema.Attribute.String;
   };
 }
